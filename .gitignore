@@ -1,0 +1,6 @@
+/.idea
+/vendor
+/*.cache
+/bin/
+.idea
+cache
